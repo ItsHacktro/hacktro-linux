@@ -1,0 +1,5 @@
+app.drey.EarTag
+com.brave.Browser
+io.missioncenter.MissionCenter
+io.qt.qtwebengine.BaseApp
+org.kde.kdenlive

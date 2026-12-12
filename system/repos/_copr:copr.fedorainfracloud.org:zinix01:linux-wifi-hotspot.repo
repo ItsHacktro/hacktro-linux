@@ -1,0 +1,11 @@
+[copr:copr.fedorainfracloud.org:zinix01:linux-wifi-hotspot]
+name=Copr repo for linux-wifi-hotspot owned by zinix01
+baseurl=https://download.copr.fedorainfracloud.org/results/zinix01/linux-wifi-hotspot/fedora-$releasever-$basearch/
+type=rpm-md
+skip_if_unavailable=True
+gpgcheck=1
+gpgkey=https://download.copr.fedorainfracloud.org/results/zinix01/linux-wifi-hotspot/pubkey.gpg
+repo_gpgcheck=0
+enabled=1
+enabled_metadata=1
+priority=1

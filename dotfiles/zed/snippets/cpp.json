@@ -1,0 +1,6 @@
+{
+  "std::endl without parens": {
+    "prefix": ["endl", "std::endl"],
+    "body": ["std::endl"]
+  }
+}

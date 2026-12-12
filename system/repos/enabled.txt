@@ -1,0 +1,19 @@
+repo id                                                             repo name
+code                                                                Visual Studio Code
+copr:copr.fedorainfracloud.org:avengemedia:danklinux                Copr repo for danklinux owned by avengemedia
+copr:copr.fedorainfracloud.org:leloubil:wl-clip-persist             Copr repo for wl-clip-persist owned by leloubil
+copr:copr.fedorainfracloud.org:lionheartp:Hyprland                  Copr repo for Hyprland owned by lionheartp
+copr:copr.fedorainfracloud.org:tofik:nwg-shell                      Copr repo for nwg-shell owned by tofik
+copr:copr.fedorainfracloud.org:zinix01:linux-wifi-hotspot           Copr repo for linux-wifi-hotspot owned by zinix01
+coprdep:copr.fedorainfracloud.org:erikreider:SwayNotificationCenter Copr copr.fedorainfracloud.org/tofik/nwg-shell runtime dependency #2 - erikreider/SwayNotificationCenter
+coprdep:copr.fedorainfracloud.org:mochaa:gtk-session-lock           Copr copr.fedorainfracloud.org/tofik/nwg-shell runtime dependency #3 - mochaa/gtk-session-lock
+coprdep:copr.fedorainfracloud.org:tofik:sway                        Copr copr.fedorainfracloud.org/tofik/nwg-shell runtime dependency #1 - tofik/sway
+fedora                                                              Fedora 44 - x86_64
+fedora-cisco-openh264                                               Fedora 44 openh264 (From Cisco) - x86_64
+protonvpn-fedora-stable                                             ProtonVPN Fedora Stable repository
+rpmfusion-free                                                      RPM Fusion for Fedora 44 - Free
+rpmfusion-free-updates                                              RPM Fusion for Fedora 44 - Free - Updates
+rpmfusion-nonfree                                                   RPM Fusion for Fedora 44 - Nonfree
+rpmfusion-nonfree-updates                                           RPM Fusion for Fedora 44 - Nonfree - Updates
+terra                                                               Terra 44
+updates                                                             Fedora 44 - x86_64 - Updates
