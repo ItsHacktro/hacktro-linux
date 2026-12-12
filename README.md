@@ -1,4 +1,4 @@
-# Hacktro Linux
+# Hacktro Linux (Not Tested yet so be aware)
 
 My personal Fedora Linux setup and configuration backup.
 
